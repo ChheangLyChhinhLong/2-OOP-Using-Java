@@ -1,11 +1,3 @@
-import java.util.Scanner;
-
-/**
- * A mini ATM application with PIN login, deposit and withdrawal.
- *
- * @author ChhinhLong ChheangLy
- * @version 1.0
- */
 public class Lab31_MiniATM {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);

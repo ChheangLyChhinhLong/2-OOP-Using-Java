@@ -1,9 +1,3 @@
-/**
- * Prints a formatted coffee shop receipt with discount, VAT and KHR total.
- *
- * @author ChhinhLong ChheangLy
- * @version 1.0
- */
 public class Lab02_FullReceipt {
     public static void main(String[] args) {
         String border = "==============================================";

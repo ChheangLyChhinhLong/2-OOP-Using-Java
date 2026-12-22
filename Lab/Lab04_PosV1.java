@@ -1,11 +1,3 @@
-import java.util.Scanner;
-
-/**
- * A two-item coffee shop POS calculator.
- *
- * @author ChhinhLong ChheangLy
- * @version 1.0
- */
 public class Lab04_PosV1 {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);

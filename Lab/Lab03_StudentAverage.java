@@ -1,11 +1,3 @@
-import java.util.Scanner;
-
-/**
- * Calculates a student's total and average score.
- *
- * @author ChhinhLong ChheangLy
- * @version 1.0
- */
 public class Lab03_StudentAverage {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);

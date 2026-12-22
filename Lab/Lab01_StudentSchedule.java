@@ -1,9 +1,3 @@
-/**
- * Displays a student's profile and weekly class schedule.
- *
- * @author ChhinhLong ChheangLy
- * @version 1.0
- */
 public class Lab01_StudentSchedule {
     public static void main(String[] args) {
         String border = "==================================================";
