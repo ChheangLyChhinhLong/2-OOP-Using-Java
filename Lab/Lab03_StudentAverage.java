@@ -1,3 +1,5 @@
+import java.util.Scanner;
+
 public class Lab03_StudentAverage {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);

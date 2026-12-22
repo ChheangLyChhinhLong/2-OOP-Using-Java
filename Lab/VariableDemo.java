@@ -5,7 +5,8 @@ public class VariableDemo {
         double price = 2.50;
         String productName = "Apple";
         quantity = 5;
-        double totalCost = quantity * unitPrice;
-        System.out.println("%s: %d units at $%.2f each. Total cost: $%.2f", productName, quantity, price, totalCost);
+        double totalCost = quantity * price;
+        System.out.printf("%s: %d units at $%.2f each. Total cost: $%.2f%n",
+                productName, quantity, price, totalCost);
     }
 }
